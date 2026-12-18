@@ -64,3 +64,4 @@
 - [Humus-3D](http://www.humus.name/index.php?page=3D&start=16)
 - [Inigo Quilez](http://iquilezles.org/prods/index.htm) - write a lot of great demoscene.
 - [Nathan Reed's coding blog](http://www.reedbeta.com/all/)
+- [Gurdharam Engineering - Three.js Mobile DPR & WebGL Audits](https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization) - practical mobile WebGL DPR clamping and binary GLB optimization notes.
